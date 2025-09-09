@@ -1,0 +1,33 @@
+# Env variables and sensitive config
+.env
+alembic.ini
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Editor configs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite (if applicable)
+*.sqlite3
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Alembic migrations cache
+migrations/__pycache__/
+migrations/versions/__pycache__/
